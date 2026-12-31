@@ -27,7 +27,7 @@ COPY . .
 RUN pnpm run build
 
 
-FROM chainguard/node@sha256:4099ba487b3ec8001387fb2f0f59d0961c4e59b386534a231ca42d85fd1960dc as release
+FROM chainguard/node@sha256:4eef2a4d269ab7542d602502fc2ddbbf654f0a4420ece4f09795378bd83ef76f as release
 
 # Non-root user uid=65532(node) is used by default
 USER node
